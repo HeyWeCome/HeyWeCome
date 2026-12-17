@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hello, I'm HeyWeCome (Weikang He)</h1>
-<h3 align="center">A Passionate Developer and Problem Solver from China</h3>
+<h3 align="center">Founder of WildPrior Lab</h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=heywecome&label=Profile%20views&color=0e75b6&style=flat" alt="heywecome" /> </p>
 
